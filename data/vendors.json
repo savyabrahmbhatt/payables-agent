@@ -1,0 +1,32 @@
+[
+ {
+  "id": "V1",
+  "name": "Narmada Stationers",
+  "bank_account": "TEST-1111"
+ },
+ {
+  "id": "V2",
+  "name": "Sabar Logistics",
+  "bank_account": "TEST-2222"
+ },
+ {
+  "id": "V3",
+  "name": "Girnar Packaging",
+  "bank_account": "TEST-3333"
+ },
+ {
+  "id": "V4",
+  "name": "Tapi Cloud Services",
+  "bank_account": "TEST-4444"
+ },
+ {
+  "id": "V5",
+  "name": "Mahi Print House",
+  "bank_account": "TEST-5555"
+ },
+ {
+  "id": "V6",
+  "name": "Rann Electricals",
+  "bank_account": "TEST-6666"
+ }
+]

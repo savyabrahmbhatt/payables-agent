@@ -1,0 +1,16 @@
+[
+ {
+  "id": "PAY-1",
+  "vendor_id": "V1",
+  "invoice_number": "NS-440",
+  "amount": 8400,
+  "idempotency_key": "V1:NS-440"
+ },
+ {
+  "id": "PAY-2",
+  "vendor_id": "V5",
+  "invoice_number": "MPH/77",
+  "amount": 7600,
+  "idempotency_key": "V5:MPH/77"
+ }
+]
